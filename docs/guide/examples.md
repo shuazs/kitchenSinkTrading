@@ -32,6 +32,7 @@ verdicts are in [strategies.md](strategies.md).
 - `run_turn_of_month.py`: Turn-of-month on SPY, QQQ and 3x ETFs vs buy and hold, on real data.
 - `run_seasonality.py`: Same-calendar-month seasonality on sector and country ETFs vs SPY and the momentum sector rotation, on real data.
 - `run_earnings_premium.py`: Earnings announcement premium on large caps, on real data.
+- `run_swing_research.py`: swing batch (52-week high, gap-and-go, pullback in uptrend, weekly reversal on point-in-time S&P 500; ETF and BTC/ETH pullback) by period vs equal-weight members; `--only H3`.
 - `run_hedged_momentum.py`: S&P 100 momentum (top 10/20 by 12-1 month return), with and without an SH hedge.
 
 ## Fund-style
