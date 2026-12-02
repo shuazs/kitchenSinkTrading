@@ -47,6 +47,7 @@ prices, short crypto history), not forecasts.
 | [Alpha hunt batch 12 (last): near-miss re-tests](https://claude.ai/artifact/AWmWK4Z56RNuAyR8NWzcV8) | (standalone) | `run_alpha_batch12.py` |
 | [Alpha hunt batch 11: Polymarket replication, theme jumps, rebalancing flows](https://claude.ai/artifact/GaxmB69TGhe8DRZ2XgRb7H) | (standalone) | `run_alpha_batch11.py` |
 | [Alpha hunt batch 10: Kalshi 15-min markets, single-stock LETFs, EM carry](https://claude.ai/artifact/Nkad2Vkuf8fVVQqfDP1EEN) | (standalone) | `run_alpha_batch10.py` |
+| [Longer-term swing strategies](https://claude.ai/artifact/JR3X6xryrGVM4rzwQHKML4) | `strategies/swing.py` | `run_swing_research.py`, `paper_loggers/trend_pullback.py` |
 
 ## Summaries
 
@@ -498,3 +499,12 @@ families. The January commodity window shows up only in index members, which
 fits the index-reweight story, but at t 2.4 and not before 2000. The LETF
 reversal is positive but not significant on 35 newer 2x names. Both stay on
 the paper-trading list.
+
+**Longer-term swing strategies (Dec 2026).** Six pre-registered swing rules
+(holds of days to weeks), judged on point-in-time S&P 500 members against the
+equal-weight basket of the same names. None pass. The 52-week-high effect,
+gap-and-go (a price-only post-earnings drift proxy), ETF pullbacks and BTC/ETH
+dip buying all lose to their benchmarks; weekly reversal is noisy (t 1.5,
+2013-18 negative). Buying a 10-day-low dip in a strong large cap above its
+200-day average is a weak near miss (15.2% vs 10.9% in-sample, 20.7% vs 13.6%
+holdout, but excess t 0.9 and very cost-sensitive) and goes to paper trading.
